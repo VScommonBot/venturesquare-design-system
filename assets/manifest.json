@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "usage_policy": "ASSET_POLICY.md",
+  "files": [
+    {
+      "path": "assets/template-screenshots/report-document-template.png",
+      "bytes": 687300,
+      "sha256": "10d150adfd2f98af64e4456b49421fa3b810fa9adf10da00a8acfc19696b928e",
+      "classification": "ai-generated-reference-mockup",
+      "ai_generated": true,
+      "official_logo_composited_after_generation": true,
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "assets/template-screenshots/slide-content-template.png",
+      "bytes": 967019,
+      "sha256": "3d69114084bfa2a091076567a99f8bb4022783874d81dabcaf98357a7bb818fc",
+      "classification": "ai-generated-reference-mockup",
+      "ai_generated": true,
+      "official_logo_composited_after_generation": true,
+      "width": 2048,
+      "height": 1152
+    },
+    {
+      "path": "assets/template-screenshots/slide-cover-template.png",
+      "bytes": 1208677,
+      "sha256": "055a092ce7a9a2fb879611765864d3416912b81346c9ae562047ff7fd8dc7ca5",
+      "classification": "ai-generated-reference-mockup",
+      "ai_generated": true,
+      "official_logo_composited_after_generation": true,
+      "width": 2048,
+      "height": 1152
+    },
+    {
+      "path": "assets/template-screenshots/website-landing-template.png",
+      "bytes": 723890,
+      "sha256": "e9f2c4c7d12f9ac3578ab080cd8a959a7140077758ece8f7d8195fa61fa25635",
+      "classification": "ai-generated-reference-mockup",
+      "ai_generated": true,
+      "official_logo_composited_after_generation": true,
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "assets/venturesquare-logo/[벤처스퀘어]Logo.ai",
+      "bytes": 421972,
+      "sha256": "11d99f4e140e18f86da7745a91678c4de71d65d48dca36acaa88e96b0808b259",
+      "classification": "official-logo-source",
+      "ai_generated": false
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-one-line-black-mono.png",
+      "bytes": 19838,
+      "sha256": "8b875cd0b9edd4c92bb6a9cd3a74a6eb9710e20b1e9207f5ee0aa185391a399b",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1498,
+      "height": 274
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-one-line-color-light.png",
+      "bytes": 22371,
+      "sha256": "6056042b4b3d94d5ba2c5a3b255a98adac2007dc7a4f9ebe2b02a4fe1665ec75",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1498,
+      "height": 274
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-one-line-white-dark.png",
+      "bytes": 26902,
+      "sha256": "11061e10ae77f4d054bcbe470ba85aefb797cb6a0a563c0615826635d178928e",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1498,
+      "height": 274
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-two-line-black-mono.png",
+      "bytes": 26325,
+      "sha256": "d71dcf5598a4a1783cdf96ba43d1abc23de89d0746420bc5ee290fb9d5b3d973",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1057,
+      "height": 362
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-two-line-color-light.png",
+      "bytes": 26215,
+      "sha256": "35f3442fd774787906fcfb71a9f481d67a58304e2a0d577becccda461f1cff71",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1057,
+      "height": 362
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/english-two-line-white-dark.png",
+      "bytes": 30719,
+      "sha256": "44421b7ac912ffd29bb434abe1ea9c9faed1070cc9fe7c9725fbeb7b235fa05f",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1057,
+      "height": 362
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-one-line-black-mono.png",
+      "bytes": 14311,
+      "sha256": "5fbce3e7d63aafd10fd8299198888bf8b4bb6b52071c3f866685622c73429f90",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1101,
+      "height": 310
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-one-line-color-light.png",
+      "bytes": 17299,
+      "sha256": "b7d392e0fddfcd3bbbf9fd8fcd3fe2a07aa05de4deb22c40eb5077456fba5b01",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1101,
+      "height": 310
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-one-line-white-dark.png",
+      "bytes": 18991,
+      "sha256": "8d849f2f751386e498a4c977cefce64af19662217e43636da25b7398cd15ed03",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 1101,
+      "height": 310
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-stacked-black-mono.png",
+      "bytes": 14396,
+      "sha256": "45cf322b85cd4e2a9394e9d0d155c98505ab12a10597a785d92b9d68cfa5bd3f",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 643,
+      "height": 540
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-stacked-color-light.png",
+      "bytes": 17506,
+      "sha256": "c2f6ef074e628118a2f6aee33af805d8ed7645ef84d68f3e5d8f9e68ce3e70d6",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 643,
+      "height": 540
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/korean-stacked-white-dark.png",
+      "bytes": 18854,
+      "sha256": "a281ae914d7b31bce4e79316cf9b931ec629ba5224af0fc320af9c4de8285587",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 643,
+      "height": 540
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/symbol-black-mono.png",
+      "bytes": 6164,
+      "sha256": "d57a54d0dd6d6fddbcc2e15c69bd3d3e938fc0cc9a8d5ee6417d565032ebf4d6",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 351,
+      "height": 352
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/symbol-color-light.png",
+      "bytes": 9060,
+      "sha256": "1e61ee38cfe9d440733bf9a2edcf71743aa4ff1ce48ba785b4921b7b33064f4d",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 351,
+      "height": 351
+    },
+    {
+      "path": "assets/venturesquare-logo/variants/symbol-white-dark.png",
+      "bytes": 7765,
+      "sha256": "d08029e05db90895a96d52ad2e957ce3762e0af789854c3158e7cfff2c83c246",
+      "classification": "approved-logo-export",
+      "ai_generated": false,
+      "width": 351,
+      "height": 352
+    },
+    {
+      "path": "assets/venturesquare-logo/벤처스퀘어_Logo.svg",
+      "bytes": 10504,
+      "sha256": "e6a147febef5cfccef95d3a5437cab9b7a3e89caf89179530d6e83c326db2242",
+      "classification": "official-logo-source",
+      "ai_generated": false
+    }
+  ]
+}

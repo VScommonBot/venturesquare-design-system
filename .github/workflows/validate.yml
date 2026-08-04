@@ -1,0 +1,41 @@
+name: Validate design system
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "20"
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Lint DESIGN.md
+        run: npx -y @google/design.md@0.4.0 lint DESIGN.md
+
+      - name: Verify generated token exports
+        run: python3 scripts/export_tokens.py --check
+
+      - name: Validate documents and assets
+        run: |
+          python3 -m scripts.test_validate
+          python3 -m scripts.validate

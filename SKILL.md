@@ -15,12 +15,15 @@ Use this skill when:
 
 Do **not** use this skill for internal operations, credentials, private memos, HR/finance/legal details, unreleased business data, or Google Workspace permission policy. Those belong in private/internal skills.
 
-## Canonical reference
+## Canonical references
 
-Read `VS_DESIGN_SYSTEM.md` when you need detailed brand rules, PPT template structure, HWP/document patterns, color ratios, or typography scale.
+Read `VS_DESIGN_SYSTEM.md` for detailed brand rules, layout patterns, official company information, and editorial guidance. Read `DESIGN.md` for machine-readable normative tokens.
 
-Public repository:
-`https://github.com/mse-lang/venturesquare-design-system`
+Repository roles:
+- Private management source: `https://github.com/mse-lang/venturesquare-design-system`
+- Canonical public distribution: `https://github.com/VScommonBot/venturesquare-design-system`
+
+Agents without access to the private source must use the canonical public distribution. Public materials are released only after source, rights, privacy, accessibility, and validation checks pass.
 
 ## Official identity
 
@@ -40,7 +43,7 @@ Use the official palette first:
 - White: `#FFFFFF` — primary canvas
 - Light Gray: `#F2F2F2` — table headers, disabled boxes, section separation
 - Border Gray: `#D9D9D9` — borders and dividers
-- Mid Gray: `#7F7F7F` — captions, footer, secondary text
+- Mid Gray: `#7F7F7F` — decorative rules, disabled visuals, chart support; not small text
 
 Avoid generic AI purple/blue gradients, neon glows, random decorative colors, and pure black `#000`.
 
@@ -141,7 +144,7 @@ For public reports and documents:
 
 - White canvas, Brand Black body text, Main Blue headings or section bars.
 - Tables: Light Gray header, Border Gray grid, Brand Black cell text.
-- Footers: Mid Gray, page number, document title.
+- Footers: Brand Black, page number, document title. Do not use Mid Gray for 8–9pt text.
 - Keep public-safe copy; exclude private operations, internal systems, credentials, personal data, or unreleased business details.
 
 ## Template screenshot examples
